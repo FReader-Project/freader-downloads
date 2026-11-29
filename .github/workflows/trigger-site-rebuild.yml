@@ -1,0 +1,35 @@
+# The FReader website (FReader-Project/freader-website) is statically
+# generated and reads this repo's releases at build time, so every new
+# release here must trigger a site rebuild for the download links to
+# refresh. Requires a VERCEL_DEPLOY_HOOK_URL secret (Vercel → Project →
+# Settings → Git → Deploy Hooks → create one, paste the URL here).
+#
+# Note: releases in this repo are created by the private freader repo's CI
+# (desktop.yml / mobile.yml) using the FREADER_DOWNLOADS_TOKEN PAT —
+# PAT-created releases DO fire the `release` event here (only events from
+# the default GITHUB_TOKEN are suppressed).
+
+name: Trigger website rebuild
+
+on:
+    release:
+        types: [published]
+    workflow_dispatch:
+
+permissions: {}
+
+jobs:
+    rebuild-website:
+        runs-on: ubuntu-latest
+        steps:
+            - name: Trigger Vercel deploy hook
+              env:
+                  HOOK_URL: ${{ secrets.VERCEL_DEPLOY_HOOK_URL }}
+              run: |
+                  if [[ -z "$HOOK_URL" ]]; then
+                    echo "Set VERCEL_DEPLOY_HOOK_URL in this repository's Actions secrets."
+                    echo "(Vercel → Project → Settings → Git → Deploy Hooks → create, paste URL)"
+                    exit 1
+                  fi
+                  curl -sSf -X POST "$HOOK_URL"
+                  echo "Deploy hook triggered — the website is rebuilding with the new release links."
