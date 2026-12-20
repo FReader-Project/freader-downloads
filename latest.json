@@ -1,0 +1,23 @@
+{
+  "version": "0.1.0",
+  "notes": "Initial FReader desktop release",
+  "pub_date": "2026-12-19T00:00:00Z",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/FReader-Project/freader-downloads/releases/download/desktop-v0.1.0/FReader-0.1.0-x64-setup.exe",
+      "signature": ""
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/FReader-Project/freader-downloads/releases/download/desktop-v0.1.0/FReader-0.1.0-x64.dmg",
+      "signature": ""
+    },
+    "darwin-aarch64": {
+      "url": "https://github.com/FReader-Project/freader-downloads/releases/download/desktop-v0.1.0/FReader-0.1.0-aarch64.dmg",
+      "signature": ""
+    },
+    "linux-x86_64": {
+      "url": "https://github.com/FReader-Project/freader-downloads/releases/download/desktop-v0.1.0/FReader-0.1.0-x64.AppImage",
+      "signature": ""
+    }
+  }
+}
