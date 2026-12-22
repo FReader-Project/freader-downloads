@@ -1,22 +1,22 @@
 {
-  "version": "0.2.0",
-  "notes": "FReader 0.2.0 for Windows, macOS, and Linux.",
-  "pub_date": "2026-12-20T13:55:59Z",
+  "version": "0.2.2",
+  "notes": "Audiobooks now resume where you left off, and reading stats show real numbers from your library.",
+  "pub_date": "2026-12-22T20:26:50Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/FReader-Project/freader-downloads/releases/download/desktop-v0.2.0/FReader_0.2.0_x64-setup.exe",
+      "url": "https://github.com/FReader-Project/freader-downloads/releases/download/desktop-v0.2.2/FReader_0.2.2_x64-setup.exe",
       "signature": ""
     },
     "darwin-x86_64": {
-      "url": "https://github.com/FReader-Project/freader-downloads/releases/download/desktop-v0.2.0/FReader_0.2.0_x64.dmg",
+      "url": "https://github.com/FReader-Project/freader-downloads/releases/download/desktop-v0.2.2/FReader_0.2.2_x64.dmg",
       "signature": ""
     },
     "darwin-aarch64": {
-      "url": "https://github.com/FReader-Project/freader-downloads/releases/download/desktop-v0.2.0/FReader_0.2.0_aarch64.dmg",
+      "url": "https://github.com/FReader-Project/freader-downloads/releases/download/desktop-v0.2.2/FReader_0.2.2_aarch64.dmg",
       "signature": ""
     },
     "linux-x86_64": {
-      "url": "https://github.com/FReader-Project/freader-downloads/releases/download/desktop-v0.2.0/FReader_0.2.0_amd64.AppImage",
+      "url": "https://github.com/FReader-Project/freader-downloads/releases/download/desktop-v0.2.2/FReader_0.2.2_amd64.AppImage",
       "signature": ""
     }
   }
