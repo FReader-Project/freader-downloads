@@ -1,22 +1,22 @@
 {
-  "version": "0.2.3",
-  "notes": "Audiobook bookmarks are now saved, ebook bookmarks appear on the Bookmarks page, and the player's chapter list button works again.",
-  "pub_date": "2026-12-23T11:38:02Z",
+  "version": "0.2.4",
+  "notes": "Large audiobooks now show all their chapters and their author, you can import .m4b files, and ebooks in Scroll view carry on into the next chapter.",
+  "pub_date": "2026-12-24T20:23:45Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/FReader-Project/freader-downloads/releases/download/desktop-v0.2.3/FReader_0.2.3_x64-setup.exe",
+      "url": "https://github.com/FReader-Project/freader-downloads/releases/download/desktop-v0.2.4/FReader_0.2.4_x64-setup.exe",
       "signature": ""
     },
     "darwin-x86_64": {
-      "url": "https://github.com/FReader-Project/freader-downloads/releases/download/desktop-v0.2.3/FReader_0.2.3_x64.dmg",
+      "url": "https://github.com/FReader-Project/freader-downloads/releases/download/desktop-v0.2.4/FReader_0.2.4_x64.dmg",
       "signature": ""
     },
     "darwin-aarch64": {
-      "url": "https://github.com/FReader-Project/freader-downloads/releases/download/desktop-v0.2.3/FReader_0.2.3_aarch64.dmg",
+      "url": "https://github.com/FReader-Project/freader-downloads/releases/download/desktop-v0.2.4/FReader_0.2.4_aarch64.dmg",
       "signature": ""
     },
     "linux-x86_64": {
-      "url": "https://github.com/FReader-Project/freader-downloads/releases/download/desktop-v0.2.3/FReader_0.2.3_amd64.AppImage",
+      "url": "https://github.com/FReader-Project/freader-downloads/releases/download/desktop-v0.2.4/FReader_0.2.4_amd64.AppImage",
       "signature": ""
     }
   }
