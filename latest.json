@@ -1,23 +1,43 @@
 {
-  "version": "0.2.4",
-  "notes": "Large audiobooks now show all their chapters and their author, you can import .m4b files, and ebooks in Scroll view carry on into the next chapter.",
-  "pub_date": "2026-12-24T20:23:45Z",
+  "version": "0.2.5",
+  "notes": "FReader can now update itself: it tells you when a new version is out and installs it for you. On Mac, the window has the normal red, yellow and green buttons. Removing an audiobook now stops it playing, and the Back button is no longer covered when the sidebar is hidden.",
+  "pub_date": "2026-12-25T12:26:02.718Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/FReader-Project/freader-downloads/releases/download/desktop-v0.2.4/FReader_0.2.4_x64-setup.exe",
-      "signature": ""
+      "url": "https://github.com/FReader-Project/freader-downloads/releases/download/desktop-v0.2.5/FReader_0.2.5_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUlFJeCt6dGZWelJWQVY0YW5jQVZVSFN3Y0pCOVZ4ZDkyM2MzSGYxZy82K1YvbURRekxlQnpkZWNDMEx4aVZFejhySkhJNW5tVW1sd3MwKzZRRHRtcTFVQnAyMzM5SWdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjAxNDgwCWZpbGU6RlJlYWRlcl8wLjIuNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjUKcDZOb2taNG1sUUFaUitEMmtnSzFOdW1zMFJTRW1wc1JTeEhndS9YekNtK25IOWRqYkl0ZGowNjFHOGFHbUY3MXNtV1I2Uml5eW13cHliZWhsd05RRFE9PQo="
     },
-    "darwin-x86_64": {
-      "url": "https://github.com/FReader-Project/freader-downloads/releases/download/desktop-v0.2.4/FReader_0.2.4_x64.dmg",
-      "signature": ""
+    "windows-x86_64-nsis": {
+      "url": "https://github.com/FReader-Project/freader-downloads/releases/download/desktop-v0.2.5/FReader_0.2.5_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUlFJeCt6dGZWelJWQVY0YW5jQVZVSFN3Y0pCOVZ4ZDkyM2MzSGYxZy82K1YvbURRekxlQnpkZWNDMEx4aVZFejhySkhJNW5tVW1sd3MwKzZRRHRtcTFVQnAyMzM5SWdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjAxNDgwCWZpbGU6RlJlYWRlcl8wLjIuNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjUKcDZOb2taNG1sUUFaUitEMmtnSzFOdW1zMFJTRW1wc1JTeEhndS9YekNtK25IOWRqYkl0ZGowNjFHOGFHbUY3MXNtV1I2Uml5eW13cHliZWhsd05RRFE9PQo="
+    },
+    "windows-x86_64-msi": {
+      "url": "https://github.com/FReader-Project/freader-downloads/releases/download/desktop-v0.2.5/FReader_0.2.5_x64_en-US.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUlFJeCt6dGZWellMZFBtYnNHTDVsTisrMEVWdjJXbFV1U0traWVXaXhmemo1cTA0MkF3bVVlWHFqOC81Z01DcG12TXNnQVpVOFo2L2czcmltWEgwT05RRitraE1IblFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjAxNDgwCWZpbGU6RlJlYWRlcl8wLjIuNV94NjRfZW4tVVMubXNpCXZlcnNpb246MC4yLjUKVzZodVFuN0ZCRHZVQ2pzYW5hTjdDdjFBOUdjNFZFRytnUmFLVjRDcDJsR3ludzNiVHJVb01DNUt4Ty9FcjBscGl1N3VNbG9CY0d5ZTc4akNucVd2Q3c9PQo="
     },
     "darwin-aarch64": {
-      "url": "https://github.com/FReader-Project/freader-downloads/releases/download/desktop-v0.2.4/FReader_0.2.4_aarch64.dmg",
-      "signature": ""
+      "url": "https://github.com/FReader-Project/freader-downloads/releases/download/desktop-v0.2.5/FReader_aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUlFJeCt6dGZWelNOelE5djdUTnluL0F5TmlqMTJOcXA5UExPTlRzdDYyNHh2cDl2NWhvWFVGL1UwK2t6dGM2Vm5aMUhYQmZhQjh4NjFSMnlobUFhRlJ2dnJlUGpabVF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjAwODkxCWZpbGU6RlJlYWRlci5hcHAudGFyLmd6CXZlcnNpb246MC4yLjUKeEx3TnZUdGxIb01XMStPZlZnN00vdFRPSkJuOCtUdjFaQ25PcmxBQnRvUUlnZEFSQ2lGaW9WNE5NUDMva0RlTUtXbUlNclQ3WjU2dlpCQ2FaaTJKRHc9PQo="
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/FReader-Project/freader-downloads/releases/download/desktop-v0.2.5/FReader_x64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUlFJeCt6dGZWemFDVUtNcEhYakJScEw2RXJEdXEwZXd0MjNzRlQ4V3lVWUlwdUlOQUM5NUtHTE1xZ0QxdUROTjdrOEZUSXpzUFUwMmlyWmtUN3FkRG00c0VSRmZ1b1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjAwODg5CWZpbGU6RlJlYWRlci5hcHAudGFyLmd6CXZlcnNpb246MC4yLjUKdXlSYXlSblFMYTFKUlBIVmYzekF0bWdZMmpvM1BDWjVIdms3NWlEL01VQXNnZUVQZDRNUkg2ajBqTWVPRWI1UEhKUG0wQ1FRdk43NTU1cW1OdzFGQ0E9PQo="
     },
     "linux-x86_64": {
-      "url": "https://github.com/FReader-Project/freader-downloads/releases/download/desktop-v0.2.4/FReader_0.2.4_amd64.AppImage",
-      "signature": ""
+      "url": "https://github.com/FReader-Project/freader-downloads/releases/download/desktop-v0.2.5/FReader_0.2.5_amd64.AppImage",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUlFJeCt6dGZWelJtOUQyYXc2TVNtU0NBd0UxeTJ2Y1N3dm16NW1HOHh2Qm85L2tVZkJCUDV1dUVqYnlBQnhCd1daZDAxTXBIaWxZR3JHL3ZUOE1LS1VtSi9EYjVFc2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjAxNDEwCWZpbGU6RlJlYWRlcl8wLjIuNV9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuMi41CkZxUlNuRjVqNzBaZG5TeVpyR0N1N3hKakdNZzNWcVBDWkRiaXV0ZXpUZTBFWGY3ZDk4YzM0SVlVUmt0cXEyVXFhVk0wemxpdjkzYTZTaGoyUHFMNUNnPT0K"
+    },
+    "linux-x86_64-appimage": {
+      "url": "https://github.com/FReader-Project/freader-downloads/releases/download/desktop-v0.2.5/FReader_0.2.5_amd64.AppImage",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUlFJeCt6dGZWelJtOUQyYXc2TVNtU0NBd0UxeTJ2Y1N3dm16NW1HOHh2Qm85L2tVZkJCUDV1dUVqYnlBQnhCd1daZDAxTXBIaWxZR3JHL3ZUOE1LS1VtSi9EYjVFc2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjAxNDEwCWZpbGU6RlJlYWRlcl8wLjIuNV9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuMi41CkZxUlNuRjVqNzBaZG5TeVpyR0N1N3hKakdNZzNWcVBDWkRiaXV0ZXpUZTBFWGY3ZDk4YzM0SVlVUmt0cXEyVXFhVk0wemxpdjkzYTZTaGoyUHFMNUNnPT0K"
+    },
+    "linux-x86_64-deb": {
+      "url": "https://github.com/FReader-Project/freader-downloads/releases/download/desktop-v0.2.5/FReader_0.2.5_amd64.deb",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUlFJeCt6dGZWemQ2M3lTNXNLMEpGTTVuQkFOOHVSY3Z2T00xQlVCYlNNNThWVmNUaHdudktlWXdVQlZ2MVZIeHZMYzJnRXVncExmR0V6dUYzVy9Kdnl6QktudXJUWHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjAxNDEwCWZpbGU6RlJlYWRlcl8wLjIuNV9hbWQ2NC5kZWIJdmVyc2lvbjowLjIuNQpUNkZoWTYwTVpvOXFIbU42SzEzcjdEbk92UUNqSS84SnkxKzI4SFhvWnRkNE50cVkzMG10Tnp1REdVbEpKd0hNUkpWTlkyTldVWjlLcE9rcGpETDNEZz09Cg=="
+    },
+    "linux-x86_64-rpm": {
+      "url": "https://github.com/FReader-Project/freader-downloads/releases/download/desktop-v0.2.5/FReader-0.2.5-1.x86_64.rpm",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSUlFJeCt6dGZWelVadHpCRDF2WU5oeThJSzZ5RjVGbVBQWXRoUTkrWWgzRDVrRUhFb2VuNFcrV3hHc0loQ3VNVXhoM2tHZE1IQmFRclhvZWdTVFdTeXh3bS9QcS9GbUF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjAxNDEwCWZpbGU6RlJlYWRlci0wLjIuNS0xLng4Nl82NC5ycG0JdmVyc2lvbjowLjIuNQplNzlYRWxkeFVBTUY4KzhLUmowMGpoT3A4c3VTa2VuTnUwU2FGUnNHMjF1OFl3eVNQaHk1bm9xQWpBV1JWazVEMjJyWDdRRWp1T05WNXZZV1NkdFNEQT09Cg=="
     }
   }
 }
